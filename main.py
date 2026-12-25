@@ -3,6 +3,12 @@
 Writes one dramatic, funny final line from a smartphone at 1 percent
 battery to /output/entry.txt. The gate accepts UTF-8 text of 1 to 159
 characters, so the line is checked before it is written.
+
+The joke is a small scene everyone knows: at 1 percent the phone dims
+its screen, turns its battery icon red, and closes apps to survive —
+and its owner, instead of finding a charger, opens the camera, one of
+the hungriest things on the phone. The repeated "The camera." is the
+dying phone's disbelief, and the punch lands last.
 """
 import os
 
